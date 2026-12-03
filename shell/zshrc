@@ -23,3 +23,8 @@ export PATH="$PATH:$(go env GOPATH)/bin"
 
 # Tailscale CLI (App Store build): alias, not a PATH entry, so setup-context still takes its in-memory kubeconfig path
 alias tailscale="TAILSCALE_BE_CLI=1 /Applications/Tailscale.app/Contents/MacOS/Tailscale"
+
+# Aha API
+export AHA_DOMAIN=grafana-labs
+export AHA_API_KEY="$(security find-generic-password -a "$USER" -s aha-api-key -w 2>/dev/null)"
+
