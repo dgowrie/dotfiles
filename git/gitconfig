@@ -18,7 +18,7 @@
   gpgsign = true
 
 [alias]
-	freshmain = "!f() { git fetch origin || { echo \"fetch failed\"; return 1; }; git switch main || { echo \"switch failed (unstaged/uncommitted changes?)\"; return 1; }; git pull || { echo \"pull failed\"; return 1; }; }; f"
+	freshmain = "!f() { git fetch origin || { echo \"fetch failed\"; return 1; }; git switch main || { echo \"switch failed\"; return 1; }; git pull || { echo \"pull failed\"; return 1; }; }; f"
 	aliases = config --get-regexp ^alias\\.
 	new = "!f() { if [ -z \"$1\" ]; then printf \"Branch suffix: \"; read suffix; else suffix=\"$1\"; fi; git checkout -b \"dgowrie/$suffix\" origin/main; }; f"
 	# lg — compact log viewer
