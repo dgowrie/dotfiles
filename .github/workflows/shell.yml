@@ -17,6 +17,7 @@ jobs:
       - name: Syntax check
         run: |
           zsh -n shell/functions.zsh
+          zsh -n shell/zprofile
           zsh -n shell/zshrc
 
       - name: Run function tests
